@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.QLDatSanBong" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Các tùy chỉnh theme khác ở đây -->
+    </style>
+
+    <style name="Theme.QLDatSanBong" parent="Base.Theme.QLDatSanBong" />
+
+    <!-- Style cho hình bo tròn phía sau Icon khi được chọn (Giống ảnh mẫu) -->
+    <style name="App.CustomIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/purple_light</item>
+        <item name="android:width">60dp</item>
+        <item name="android:height">32dp</item>
+    </style>
+</resources>

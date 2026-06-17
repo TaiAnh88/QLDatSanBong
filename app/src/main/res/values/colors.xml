@@ -1,0 +1,24 @@
+<resources><!-- Màu chủ đạo -->
+    <color name="green_primary">#1FAF5A</color>
+    <color name="green_dark">#0D8A42</color>
+    <color name="green_light">#E9F8EF</color>
+
+    <!-- Màu nền và chữ -->
+    <color name="background">#F6F7FB</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#1E1E1E</color>
+    <color name="text_secondary">#7A7A7A</color>
+    <color name="text_dark">#1E1E1E</color>
+    <color name="text_gray">#9E9E9E</color>
+    <color name="light_gray">#F2F2F2</color>
+
+    <!-- Màu trạng thái -->
+    <color name="orange">#FFA726</color>
+    <color name="red">#EF5350</color>
+    <color name="purple">#6F50B5</color>
+    <color name="blue_light">#E3F2FD</color>
+    <color name="orange_light">#FFF3E0</color>
+    <color name="purple_light">#F3E5F5</color>
+
+    <!-- CHÚ Ý: ĐÃ XÓA DÒNG bottom_nav_color TẠI ĐÂY ĐỂ TRÁNH TRÙNG LẶP VỚI FILE TRONG THƯ MỤC RES/COLOR -->
+</resources>
